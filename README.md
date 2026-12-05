@@ -18,7 +18,7 @@
 ## 🧪 Laboratório de agentes de IA (projeto pessoal)
 
 - Atendimento humanizado com IA no WhatsApp (Evolution API): persona, memória de conversa e agrupamento de mensagens
-- Agentes com várias ferramentas habilitadas: consulta de agenda no Google Calendar, leitura e registro de dados no Google Sheets e busca de arquivos no Google Drive
+- Agentes com várias ferramentas habilitadas: consulta e gravação de compromissos no Google Calendar; busca, inclusão, edição e exclusão de dados em planilhas do Google Sheets; busca de arquivos no Google Drive
 - Pequenas automações pessoais por mensagem: controle de gastos, consulta de rotina e cadastro e atualização de contatos
 - Consulta a documentos (RAG): arquivos Markdown de um repositório privado no GitHub, indexados com embeddings do Gemini, e agente com Llama 3.1 via Groq
 
