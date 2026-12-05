@@ -11,15 +11,9 @@
 - Versiono tudo no Git e valido antes de entregar
 - Dou atenção à segurança: acessos, dados e dependências
 
-## 🚀 Projetos
+## 💼 Trabalho atual
 
-| Projeto | O que é | Tecnologias | Código |
-|---|---|---|---|
-| [**Sales Canvas**](https://github.com/artursantana-dev/sales-canvas) | CRM de vendas com painel e funil Kanban (protótipo com dados fictícios) | React, TypeScript, Vite, Tailwind | Público |
-| **Barber Pro** | Interface de agendamento para barbearia preparada para integrar com o n8n por webhooks (demonstração) | React, TypeScript | 🔒 Privado |
-| **Dashboard de Eventos** | Painel de agenda com login (protótipo com eventos simulados) | React, TypeScript, Supabase | 🔒 Privado |
-
-> Posso apresentar os projetos privados em uma conversa pelo [LinkedIn](https://www.linkedin.com/in/artur-gon%C3%A7alves-santana-1001b83a6/).
+**ADV Sim** (sistema privado): atuo na manutenção e evolução do sistema de um escritório de advocacia, com novos módulos, integrações, mensageria e automações.
 
 ## 🧰 Tecnologias
 
