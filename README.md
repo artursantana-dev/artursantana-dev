@@ -15,9 +15,16 @@
 
 **ADVSIM** (sistema privado): atuo na manutenção e evolução do sistema de um escritório de advocacia, com novos módulos, integrações, mensageria e automações.
 
+## 🧪 Laboratório de agentes de IA (projeto pessoal)
+
+- Atendimento humanizado com IA no WhatsApp (Evolution API): persona, memória de conversa e agrupamento de mensagens
+- Agentes com várias ferramentas habilitadas: consulta de agenda no Google Calendar, leitura e registro de dados no Google Sheets e busca de arquivos no Google Drive
+- Pequenas automações pessoais por mensagem: controle de gastos, consulta de rotina e cadastro e atualização de contatos
+- Consulta a documentos (RAG): arquivos Markdown de um repositório privado no GitHub, indexados com embeddings do Gemini, e agente com Llama 3.1 via Groq
+
 ## 🧰 Tecnologias
 
-**IA e automação:** n8n · agentes de IA · engenharia de prompts
+**IA e automação:** n8n · agentes de IA · RAG · Evolution API · engenharia de prompts
 
 **Desenvolvimento:** React · TypeScript · Vite · Tailwind CSS · HTML · Git e GitHub
 
