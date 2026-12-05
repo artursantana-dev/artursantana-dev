@@ -46,3 +46,6 @@
 - NoCode StartUp: projetos de IA, engenharia de prompts, agentes de IA e n8n
 - DIO: introdução à inteligência artificial e modelos de linguagem
 - Hashtag Treinamentos (em andamento): Python e agentes de IA com n8n
+- RL System: Java básico, HTML e MySQL (2013–2014)
+- SENAI Bahia: competências transversais em TIC (2013)
+- PCDATA: montagem e manutenção de computadores e eletrônica básica (2009)
