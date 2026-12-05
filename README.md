@@ -13,7 +13,7 @@
 
 ## 💼 Trabalho atual
 
-**ADV Sim** (sistema privado): atuo na manutenção e evolução do sistema de um escritório de advocacia, com novos módulos, integrações, mensageria e automações.
+**ADVSIM** (sistema privado): atuo na manutenção e evolução do sistema de um escritório de advocacia, com novos módulos, integrações, mensageria e automações.
 
 ## 🧰 Tecnologias
 
